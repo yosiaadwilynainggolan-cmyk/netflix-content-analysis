@@ -5,7 +5,7 @@ Data cleaning (Python) &amp; interactive dashboard (Tableau) analyzing 8,803 Net
 
 Analisis eksploratif dan pembuatan *interactive dashboard* terhadap **8.803 judul** di katalog Netflix (2008–2021) untuk mengidentifikasi tren pertumbuhan konten, kontribusi negara, dan segmentasi genre serta rating audiens.
 
-🔗 **Interactive Dashboard:** [Lihat Dashboard di Tableau Public](MASUKKAN_LINK_TABLEAU_PUBLIC_DISINI)
+🔗 **Interactive Dashboard:** [Lihat Dashboard di Tableau Public](https://public.tableau.com/views/DashboardNetflix_17970438791840/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 [dashboard_netflix.png]
 
@@ -33,7 +33,7 @@ Sebelum masuk ke Tableau, dataset mentah (`8.803 baris, 12 kolom`) dibersihkan d
 * **Parsing Tanggal & Durasi:** Mengonversi `date_added` ke format `datetime` untuk mengekstrak `year_added` dan `month_added` (10 baris tanpa `date_added` dikecualikan khusus pada grafik tren tahunan), serta memecah `duration` menjadi angka (`duration_num`) dan satuan (`duration_unit`).
 * **Pencegahan *Double Counting*:** Mengekstrak `primary_country` dan `primary_genre` dari kolom multi-nilai agar agregasi di Tableau tetap akurat.
 
-📂 *Lihat kode lengkapnya di file [`data_cleaning.ipynb`](MASUKKAN_NAMA_FILE_SCRIPT_DISINI).*
+📂 *Lihat kode lengkapnya di file [`data_cleaning.ipynb`](data_cleaning.ipynb).*
 
 ---
 
